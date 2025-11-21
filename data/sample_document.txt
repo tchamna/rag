@@ -1,0 +1,26 @@
+Sample Document for Testing Local RAG System
+
+Introduction
+This is a sample document created to test the local RAG comparison dashboard. The system should be able to index this document and answer questions about its contents.
+
+Key Features
+The Local RAG Comparison Dashboard supports four different retrieval methods:
+- LangChain with Chroma vector store
+- LlamaIndex with FAISS indexing
+- Haystack 2.x with in-memory document store
+- Vanilla FAISS implementation
+
+Privacy and Security
+All processing happens locally using Ollama models. No data is sent to external APIs or cloud services. This ensures complete privacy for sensitive documents.
+
+Performance Metrics
+The system evaluates each method using RAGAS metrics including faithfulness, answer relevancy, and context precision. Response times are measured to compare efficiency across frameworks.
+
+Test Questions
+Users can ask questions like:
+- What are the four retrieval methods supported?
+- How does the system ensure privacy?
+- What metrics are used for evaluation?
+
+Conclusion
+This document demonstrates that the ingestion pipeline can successfully process text files and make them available for retrieval-augmented generation queries.

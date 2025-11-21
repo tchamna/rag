@@ -1,0 +1,7 @@
+# Minimal requirements for rag_minimum.py (translation script)
+langchain-core
+langchain-community
+langchain-openai
+python-dotenv
+faiss-cpu
+sentence-transformers
